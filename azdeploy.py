@@ -14,6 +14,8 @@ from derivednames import _derived_names
 from showmenu import show_menu
 from clearscreen import clear_screen
 from createresourcegroup import create_resource_group
+from createacrandbuildimage import create_acr_and_build_image
+from pause import pause
 
 
 def main() -> None:
@@ -34,6 +36,14 @@ def main() -> None:
              if create_resource_group():
                   print()
                   create_acr_and_build_image(acr_name)
+             print()
+             pause()
+        elif choice == "2":
+             print()
+             if create_resource_group():
+                  print()
+                  create_app_service_plan(acr_name,app_plan, app_name)
+
 
 if __name__ == "__main__":
         main()
