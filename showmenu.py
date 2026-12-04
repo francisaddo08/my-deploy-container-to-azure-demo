@@ -1,16 +1,16 @@
 
 from clearscreen import clear_screen
+from constants import RG , LOCATION
 
-rg = "deploy-container-demo-rg"
-location = "uksouth"
+
 
 def show_menu(acr_name:str, app_plan:str) -> None:
     clear_screen()
     print("=====================================================================")
     print("    App Service Container Exercise - Deployment Script")
     print("=====================================================================")
-    print(f"Resource Group: {rg}")
-    print(f"Location: {location}")
+    print(f"Resource Group: {RG}")
+    print(f"Location: {LOCATION}")
     print(f"ACR Name: {acr_name}")
     print(f"App Service Plan: {app_plan}")
     print("=====================================================================")

@@ -11,11 +11,6 @@ def az_query(az_cli_name_and_parameters: list[str]) -> str:
     return (result.stdout or "").strip()
     
 
-
- 
-    
-
-
 if __name__ =="__main__":
  az_query( ["az", "ad", "signed-in-user", "show", "--query", "id", "-o", "tsv"])
   
